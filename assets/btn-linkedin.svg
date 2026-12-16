@@ -4,12 +4,13 @@
     @keyframes neon { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     .fade { opacity: 0; animation: fade .6s ease-out forwards; }
     @keyframes fade { to { opacity: 1; } }</style>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#3fd3d9"/></linearGradient>
+    <linearGradient id="topline" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset="0.5" stop-color="#58a6ff" stop-opacity="0.8"/><stop offset="1" stop-color="#3fd3d9" stop-opacity="0"/></linearGradient>
     <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter></defs>
-  <rect x="1" y="1" width="132" height="44" rx="10" fill="#0b0b0b" stroke="#ef444466"/>
-  <rect x="1" y="1" width="132" height="44" rx="10" fill="none" stroke="#ef4444" stroke-width="1.6" pathLength="100" stroke-dasharray="14 36" class="neon" filter="url(#glow)"/>
-  <text x="29" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#fff">in</text>
+  <rect x="1" y="1" width="132" height="44" rx="10" fill="#161b22" stroke="#58a6ff66"/>
+    <text x="29" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#fff">in</text>
   <text x="46" y="28.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">LinkedIn</text>
 </svg>
