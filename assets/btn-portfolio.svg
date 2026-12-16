@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="46" viewBox="0 0 142 46">
+  <defs><style>
+    .neon { animation: neon 4s linear infinite; }
+    @keyframes neon { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1; } }</style>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter></defs>
+  <rect x="1" y="1" width="140" height="44" rx="10" fill="#ef4444" stroke="#ef4444"/>
+  
+  <text x="29" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#fff">↗</text>
+  <text x="46" y="28.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Portfolio</text>
+</svg>
