@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="assets/title-projects.svg" width="100%" alt="Mes Projets" />
+<a href="https://aminedah.onrender.com/#projects"><img src="assets/title-projects.svg" width="100%" alt="Mes Projets" /></a>
 
 </div>
 
@@ -44,13 +44,13 @@
 
 <div align="center">
 
-<img src="assets/title-stack.svg" width="100%" alt="Stack Technique" />
-<img src="assets/stack.svg" width="100%" alt="GitHub Actions, GitLab, Terraform, Ansible, AWS, Azure, OpenShift, Docker, Kubernetes, Helm, Argo CD, Linux, Prometheus, Grafana, Python, Java, Spring Boot, Django, FastAPI, Node.js, React, Angular, PostgreSQL, MySQL, MongoDB, Hadoop, Spark, Kafka, Claude Code, MCP, Ollama" />
+<a href="https://aminedah.onrender.com/#skills"><img src="assets/title-stack.svg" width="100%" alt="Stack Technique" /></a>
+<a href="https://aminedah.onrender.com/#skills"><img src="assets/stack.svg" width="100%" alt="GitHub Actions, GitLab, Terraform, Ansible, AWS, Azure, OpenShift, Docker, Kubernetes, Helm, Argo CD, Linux, Prometheus, Grafana, Python, Java, Spring Boot, Django, FastAPI, Node.js, React, Angular, PostgreSQL, MySQL, MongoDB, Hadoop, Spark, Kafka, Claude Code, MCP, Ollama" /></a>
 
 <br/><br/>
 
-<img src="assets/title-certs.svg" width="100%" alt="Certifications" />
-<img src="assets/certs.svg" width="100%" alt="Claude Code in Action, IBM Python for Data Science, AWS Cloud Technical Essentials, IBM CI/CD, Cisco Network Technician" />
+<a href="https://aminedah.onrender.com/#certifications"><img src="assets/title-certs.svg" width="100%" alt="Certifications" /></a>
+<a href="https://aminedah.onrender.com/#certifications"><img src="assets/certs.svg" width="100%" alt="Claude Code in Action, IBM Python for Data Science, AWS Cloud Technical Essentials, IBM CI/CD, Cisco Network Technician" /></a>
 
 <sub>En préparation : AWS Solutions Architect · Docker Certified Associate</sub>
 
