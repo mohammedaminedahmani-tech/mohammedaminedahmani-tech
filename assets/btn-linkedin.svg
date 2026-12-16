@@ -11,6 +11,6 @@
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter></defs>
   <rect x="1" y="1" width="132" height="44" rx="10" fill="#161b22" stroke="#58a6ff66"/>
-    <text x="29" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#fff">in</text>
+    <text x="29" y="29" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">in</text>
   <text x="46" y="28.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#ffffff">LinkedIn</text>
 </svg>

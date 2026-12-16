@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="64" viewBox="0 0 960 64">
+  <defs><style>
+    .bar { transform-origin: 480px 0; animation: bar 3s ease-in-out infinite; }
+    @keyframes bar { 0%,100% { transform: scaleX(.4); } 50% { transform: scaleX(1); } }
+  </style>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset="1" stop-color="#0969da" stop-opacity=".6"/></linearGradient>
+  <linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset="1" stop-color="#0969da" stop-opacity=".6"/></linearGradient></defs>
+  <rect x="148.53999999999996" y="28" width="210" height="1" fill="url(#l)"/>
+  <rect x="601.46" y="28" width="210" height="1" fill="url(#r)"/>
+  <text x="480" y="38" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#1f2328">Certifications</text>
+  <rect class="bar" x="440" y="50" width="80" height="3" rx="1.5" fill="#0969da"/>
+  
+</svg>

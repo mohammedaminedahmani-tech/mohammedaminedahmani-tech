@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+  <defs>
+    <style>
+    .neon { animation: neon 4s linear infinite; }
+    @keyframes neon { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1; } }
+      .spin { transform-origin: 760px 150px; animation: spin 40s linear infinite; }
+      .spinr { transform-origin: 760px 150px; animation: spin 18s linear infinite reverse; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 50% { transform: translateY(-6px); } }
+      .scan { animation: scan 3.5s ease-in-out infinite; }
+      @keyframes scan { 0% { transform: translateY(-105px); opacity: 0; } 15%,85% { opacity: 1; } 100% { transform: translateY(105px); opacity: 0; } }
+      .type { animation: type 2.4s steps(23) .4s both; }
+      @keyframes type { from { width: 0; } to { width: 252px; } }
+      .caret { animation: blink 1s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .dot { animation: pulse 1.6s ease-in-out infinite; }
+      @keyframes pulse { 50% { opacity: .25; } }
+    </style>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#1b7c83"/></linearGradient>
+    <linearGradient id="topline" x1="0" x2="1"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset="0.5" stop-color="#0969da" stop-opacity="0.8"/><stop offset="1" stop-color="#1b7c83" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#0969da" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="halo" cx="760" cy="150" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0.35"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="holo"><feColorMatrix type="matrix" values="0.10 0.20 0.04 0 0  0.26 0.52 0.10 0 0.01  0.42 0.82 0.16 0 0.04  0 0 0 1 0"/></filter>
+    <clipPath id="face"><circle cx="760" cy="150" r="112"/></clipPath>
+    <clipPath id="typeclip"><rect class="type" x="48" y="168" height="34" width="252"/></clipPath>
+    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.28"/></pattern>
+    <linearGradient id="beam" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset="1" stop-color="#0969da" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="300" rx="18" fill="#f6f8fa"/>
+  <rect width="960" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="960" height="300" rx="18" fill="url(#halo)"/>
+  
+  <rect x="0.5" y="0.5" width="959" height="299" rx="18" fill="none" stroke="#d0d7de"/>
+  <rect x="18" y="0.5" width="924" height="1.5" fill="url(#topline)"/>
+
+  <text x="48" y="52" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" fill="#0969da">&gt; whoami</text>
+  <text x="48" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" fill="#1f2328">Mohammed Amine</text>
+  <text x="48" y="146" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" fill="#0969da">Dahmani</text>
+  <g clip-path="url(#typeclip)">
+    <text x="48" y="192" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="18" font-weight="600" letter-spacing="0" fill="#1f2328">CLOUD &amp; DEVOPS ENGINEER</text>
+  </g>
+  <rect class="caret" x="304" y="173" width="9" height="20" fill="#0969da"/>
+  <text x="48" y="222" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#59636e">Élève ingénieur en informatique · ENSA de Fès</text>
+
+  <g transform="translate(48,244)">
+    <rect width="330" height="30" rx="15" fill="#22c55e14" stroke="#22c55e55"/>
+    <circle class="dot" cx="18" cy="15" r="4.5" fill="#22c55e"/>
+    <text x="32" y="19.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#424a53">Disponible · stage PFE à partir de février 2027</text>
+  </g>
+
+  <g transform="translate(612,44)">
+    <rect width="304" height="212" rx="10" fill="#010409" stroke="#30363e"/>
+    <path d="M10 0.5h284a9.5 9.5 0 0 1 9.5 9.5v18H0.5V10A9.5 9.5 0 0 1 10 0.5z" fill="#161b23"/>
+    <rect y="28" width="304" height="1" fill="#30363e"/>
+    <circle cx="16" cy="14.5" r="5" fill="#ff5f57"/><circle cx="32" cy="14.5" r="5" fill="#febc2e"/><circle cx="48" cy="14.5" r="5" fill="#28c840"/>
+    <text x="152" y="19" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" fill="#8b949f">amine@devops: ~</text>
+    <g font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="13"><text x="16" y="62" class="fade" style="animation-delay:0.60s"><tspan fill="#3fb950">$ </tspan><tspan fill="#e6edf4">kubectl get skills</tspan></text><text x="16" y="88" class="fade" style="animation-delay:0.95s" fill="#8b949f">NAME<tspan x="180" fill="#8b949f">STATUS</tspan></text><text x="16" y="110" class="fade" style="animation-delay:1.30s" fill="#c9d1da">kubernetes<tspan x="180" fill="#3fb950">Running</tspan></text><text x="16" y="132" class="fade" style="animation-delay:1.65s" fill="#c9d1da">aws<tspan x="180" fill="#3fb950">Running</tspan></text><text x="16" y="154" class="fade" style="animation-delay:2.00s" fill="#c9d1da">terraform<tspan x="180" fill="#3fb950">Running</tspan></text><text x="16" y="176" class="fade" style="animation-delay:2.35s" fill="#c9d1da">ci-cd<tspan x="180" fill="#3fb950">Running</tspan></text><text x="16" y="202" class="fade" style="animation-delay:2.70s" fill="#3fb950">$ <tspan class="caret" fill="#58a6fe">▋</tspan></text></g>
+  </g>
+</svg>
